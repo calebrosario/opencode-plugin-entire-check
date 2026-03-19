@@ -1,5 +1,5 @@
 {
-  "name": "entire-check",
+  "name": "opencode-plugin-entire-check",
   "version": "1.0.0",
   "description": "OpenCode plugin that checks for Entire CLI on session start and prompts to initialize if not enabled",
   "type": "module",
@@ -17,8 +17,16 @@
     "session-persistence",
     "memory-management"
   ],
-  "author": "",
+  "author": "Caleb Rosario",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/calebrosario/opencode-plugin-entire-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/calebrosario/opencode-plugin-entire-check/issues"
+  },
+  "homepage": "https://github.com/calebrosario/opencode-plugin-entire-check#readme",
   "devDependencies": {
     "@opencode-ai/plugin": "^1.0.0",
     "@types/node": "^22.0.0",
