@@ -1,0 +1,30 @@
+{
+  "name": "entire-check",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that checks for Entire CLI on session start and prompts to initialize if not enabled",
+  "type": "module",
+  "main": "src/plugin.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "entire",
+    "session-persistence",
+    "memory-management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.0.0"
+  }
+}
